@@ -1,0 +1,4 @@
+# Core libraries used across the portfolio
+requests>=2.31.0       # HTTP requests (CVE lookup, API calls)
+scapy>=2.5.0           # Packet capture and crafting
+cryptography>=42.0.0   # AES-GCM, RSA, key derivation
