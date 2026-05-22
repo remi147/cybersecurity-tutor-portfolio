@@ -1,5 +1,5 @@
 # 🔐 Cybersecurity Tutor Portfolio
-**Remigiusz Ungeheuer** · [GitHub](https://github.com/remi147) · Poznań, Poland  
+**Remigiusz Ungeheuer** · [GitHub](https://github.com/remi147) · Warsaw, Poland  
 MSc Cybersecurity & Network Security · LSBR London (Online)
 
 ---
